@@ -1,0 +1,801 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+body, html {
+    background-color: #000000;
+    color: #282828;
+    font-family: 'Montserrat', sans-serif;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+h1, h2, h3, h4, h5, h6  {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0px auto;
+}
+
+.content {
+  overflow: hidden;
+  flex: 1 0 auto;
+}
+
+.wrapper {
+	display: flex;
+	flex-direction: column;
+	min-height: 100%;
+}
+
+.footer {
+	flex: 0 0 auto;
+}
+
+/* header */
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.header--inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 0 0 0;
+}
+
+
+.header--icon img {
+    width: 150px;
+    height: 108px;
+}
+
+/* nav */
+
+.nav--menu li {
+    display: inline-block;
+}
+
+.nav--link {
+    color: #fff;
+    transition: color .2s linear;
+    display: grid;
+    grid-auto-flow: column; 
+    gap: 100px; 
+    vertical-align: top;
+    margin: 0 10px;
+}
+
+.nav--link:hover {
+    color: #424242;
+}
+
+/* intro */
+
+.intro {
+    width: 100%;
+    height: 909px;
+    margin: -130px -62px 360px 0px;
+    background: url(../img/mainImg.jpg) center no-repeat;
+    background-size: cover;
+}
+
+.intro--content {
+    display: flex;
+    align-items: center;
+    padding: 237px 0px 60px 0px;
+    justify-content: space-between;
+}
+
+.intro--title {
+    text-transform: uppercase;
+    color: #fff;
+    position: relative;
+    margin-bottom: 60px;
+}
+
+.intro--title-white {
+    height: 88px;
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 88px;
+    color: #FFFFFF;
+}
+
+
+
+.intro--title-opacity {
+    height: 117px;
+    font-weight: 900;
+    font-size: 96px;
+    line-height: 117px;
+    color: transparent;
+    -webkit-text-stroke: 1px #fff;
+    font-family: sans-serif;
+}
+
+.intro--socials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 11px;
+}
+
+.socials--item {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 20px 0 0 0;
+}
+
+
+
+
+/* top-excursion */
+
+/* style.css */
+
+/* Основные стили контейнера */
+.tattoo-container {
+    position: relative;
+    width: 100%;
+    max-width: 1900px; /* Увеличил максимальную ширину */
+    margin: 40px auto; /* Добавил отступ сверху и снизу */
+    padding: 60px;
+    box-sizing: border-box;
+    min-height: 600px; /* Увеличил минимальную высоту */
+    background-color: #000; /* Черный фон */
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.1); /* Белая тень для контраста */
+    border: 2px solid #333; /* Граница контейнера */
+}
+
+/* Изображение в правом верхнем углу */
+.image-top-right {
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    width: 550px; /* Увеличил ширину */
+    height: 400px; /* Увеличил высоту */
+    object-fit: cover;
+    border-radius: 8px;
+    border: 4px solid #fff; /* Белая рамка */
+    transition: all 0.4s ease;
+    z-index: 2;
+}
+
+/* Изображение в левом нижнем углу */
+.image-bottom-left {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    width: 450px; /* Увеличил ширину */
+    height: 300px; /* Увеличил высоту */
+    object-fit: cover;
+    border-radius: 8px;
+    border: 4px solid #fff; /* Белая рамка */
+    transition: all 0.4s ease;
+    z-index: 2;
+}
+
+/* Стили для основного контента */
+.content {
+    position: relative;
+    max-width: 50%;
+    margin: 0 auto;
+    padding: 50px 30px;
+    text-align: center;
+    z-index: 3;
+    background-color: rgba(0, 0, 0, 0.7); /* Полупрозрачный черный */
+    border-radius: 10px;
+    backdrop-filter: blur(8px);
+    border: 1px solid #444;
+}
+
+/* Заголовок */
+.content h1 {
+    color: #fff; /* Белый текст */
+    margin-bottom: 25px;
+    font-family: 'Helvetica', sans-serif;
+    font-weight: 700;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 5px rgba(255, 255, 255, 0.2);
+}
+
+/* Текст */
+.content p {
+    color: #fff; /* Белый текст */
+    line-height: 1.8;
+    font-family: 'Helvetica', sans-serif;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+.content a{
+    color: #fff;
+    font-size: 26px;
+    
+}
+
+/* Эффекты при наведении на изображения */
+.image-top-right:hover,
+.image-bottom-left:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    border-color: #ffffff; /* Оранжевая рамка при наведении */
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 992px) {
+    .tattoo-container {
+        padding: 40px;
+        min-height: 500px;
+    }
+    
+    .image-top-right,
+    .image-bottom-left {
+        width: 300px;
+        height: 200px;
+    }
+    
+    .content {
+        max-width: 70%;
+    }
+}
+
+@media (max-width: 768px) {
+    .tattoo-container {
+        padding: 30px;
+        min-height: 400px;
+    }
+    
+    .image-top-right,
+    .image-bottom-left {
+        width: 200px;
+        height: 140px;
+        top: 20px;
+        right: 20px;
+        bottom: auto;
+        left: auto;
+    }
+    
+    .image-bottom-left {
+        top: auto;
+        bottom: 20px;
+        left: 20px;
+        right: auto;
+    }
+    
+    .content {
+        max-width: 85%;
+        padding: 30px 15px;
+        margin-top: 180px; /* Чтобы не перекрывалось изображениями */
+    }
+    
+    .content h1 {
+        font-size: 1.8rem;
+    }
+}
+
+.suptitle-heading {
+    
+    font-weight: 1100;
+    font-size: 60px;
+    line-height: 100px;
+    color: #ffffff;
+
+}
+
+
+
+.counter-container {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px; /* Высота контейнера равна высоте видимой области (viewport) */
+    margin: 0;
+    background-color: #000000;
+}
+
+.counter-container .container {
+    display: flex;
+    justify-content: space-around;
+    width: 80%;
+    max-width: 700px;
+    background-color: #000000;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    gap: 110px;
+}
+
+.counter-container .counter {
+   
+    text-align: center;
+    flex: 1;
+}
+
+.counter-container .counter span {
+    font-size: 70px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.counter-container .counter p {
+    margin-top: 60px;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+
+/* slider */
+
+
+
+.progress[value] {
+    width: 80%;
+    height: 8px;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.progress[value]::-webkit-progress-bar {
+  background-color: #D4D4D4;
+  border-radius: 20px;
+  box-shadow: 0 2px 5px rgb(0 68 191 / 25%) inset;
+}
+
+.progress[value]::-webkit-progress-value {
+    background-color: #0499DD;
+    border-radius: 20px;
+}
+
+/* aboutUs */
+.aboutUs {
+    margin-bottom: 150px;
+}
+
+.aboutUs-container {
+  margin: 0;
+}
+
+.aboutUs-img {
+    background: url(../img/foresetRiver.jpg) center no-repeat;
+    background-size: cover;
+    border-radius: 0px 10px 10px 0px;
+    width: 1071px;
+    height: 749px;
+    position: relative;
+    top: 0px;
+    left: 0px;
+}
+
+.aboutUs--block {
+    position: absolute;
+    top: 20%;
+    right: -25%;
+    width: 542px;
+    height: 476px;
+    background-color: #EDEDED;
+    border-radius: 10px;
+    padding: 61px 75px 105px 85px;
+}
+
+.aboutUs--block h3{
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    color: #000000;
+    margin-bottom: 40px;
+}
+
+.aboutUs--block p{
+    max-width: 382px;
+    min-height: 136px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 17px;
+    color: #282828;
+}
+
+.aboutUs--block p:first-child {
+    margin-bottom: 20px;
+}
+
+
+
+/* gallery */
+
+.gallery {
+    margin-bottom: 150px;
+}
+
+.gallery-suptitle {
+  padding: 0 160px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template: repeat(3, auto) / repeat(6, auto);
+    grid-gap: 10px 20px;
+}
+
+.gallery--item {
+    border-radius: 5px;
+}
+
+.gallery--item-first {
+    width: 503.48px;
+    height: 280.5px;
+    grid-column: 1/3;
+    grid-row: 1/1;
+}
+
+.gallery--item-second {
+    width: 362px;
+    height: 567px;
+    grid-column: 3/3;
+    grid-row: 1/3;
+}
+
+.gallery--item-third {
+    width: 269.85px;
+    height: 263.95px;
+    grid-column: 4;
+    grid-row: 1/1;
+}
+
+.gallery--item-fourth {
+    width: 216.5px;
+    height: 263.95px;
+    grid-column: 5/6;
+    grid-row: 1/1;
+}
+
+.gallery--item-fifth {
+    width: 216.5px;
+    height: 263.95px;
+    grid-row: 2/3;
+    grid-column: 1;
+}
+
+.gallery--item-sixth {
+    width: 216.5px;
+    height: 263.95px;
+    grid-row: 2/3;
+    grid-column: 2;
+}
+
+.gallery--item-seventh {
+    width: 266.85px;
+    height: 123.29px;
+    grid-column: 2/2;
+    grid-row: 2;
+}
+
+.gallery--item-eighth {
+    grid-column: 4/6;
+    grid-row: 2;
+    height: 265.5px;
+}
+
+.gallery--item img {
+  object-fit: none;
+  border-radius: 10px;
+}
+
+.map-container {
+    text-align: center;
+    padding: 20px;
+    background-color: #000000;
+    margin: 20px auto;
+    width: 100%; /* Карта занимает всю ширину */
+    max-width: none; /* Убрал ограничение по ширине */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgb(255, 255, 255);
+}
+
+.map-container h2 {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    color: #ffffff;
+}
+
+
+/* FOOTER */
+
+.footer-wrap {
+    display: flex;
+    flex-direction: row;
+    margin: 30px 0 30px 0;
+    gap: 50px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo {
+    width: 120px;
+    height: 254px;
+}
+
+.menu-footer {
+    display: flex;
+    flex-direction: column;
+    margin: 0px 35px 0px 0px;
+    list-style: none;
+}
+
+.link-footer {
+    color: #ffffff;
+    margin: 0 0 15px 0;
+    display: inline-block;
+}
+
+.nav-footer li{
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 17px;
+    color: #ffffff;
+}
+
+.numbers-item {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.footer--numbers {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer--socials {
+    display: flex;
+    flex-direction: column;
+    color: #ffffff;
+    margin: 0px 0px 28px 0px;
+}
+.footer--numbers p{
+    color: #ffffff;
+}
+
+.socials-mail {
+    display: flex;
+}
+
+.footer-icon {
+    width: 31px;
+    height: 20px;
+    margin: 0 10px 0 0;
+    color: #FFFFFF
+}
+
+.container-width {
+  margin: 0px 160px 0 160px;
+}
+
+.container-width-left {
+  margin: 0px 0px 0 160px;
+}
+
+.container-width-right {
+  margin: 0px 160px 0px 0px;
+}
+.footer {
+  background: rgba(0, 0, 0, 0.8); /* Темный полупрозрачный фон */
+  padding: 20px;
+  text-align: center;
+  z-index: 3; /* Чтобы подвал был поверх других элементов */
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Логотип */
+.logo img {
+  height: 50px; /* Высота логотипа */
+  width: auto;
+}
+
+/* Иконки социальных сетей */
+.social-icons {
+  display: flex;
+  gap: 15px; /* Расстояние между иконками */
+}
+
+.social-icons a {
+  color: #4b4b4b;
+  font-size: 1.5em;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #ffffff; /* Цвет при наведении */
+}
+
+/*******  PHONE ******/
+
+@media only screen and (min-width: 0px) and (max-width: 428px) {
+  .container-width {
+  margin: 0px 24px 0 24px;
+}
+
+.container-width-left {
+  margin: 0px 0px 0 24px;
+}
+
+.container-width-right {
+  margin: 0px 24px 0px 0px;
+}
+
+.container {
+    width: 100%;
+    color: #fff;
+}
+
+.footer {
+  flex: 0 0 auto;
+}
+
+.nav--menu li {
+    display: none;
+}
+
+/* intro */
+
+.intro {
+    max-width: 428px;
+    height: 928px;
+    margin: 0px -62px 241px 0px;
+}
+
+.intro--content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.intro--title-white {
+    font-size: 36px;
+    line-height: 44px;
+    height: 60px;
+}
+
+.intro--title-yellow {
+  font-size: 32px;
+  line-height: 48px;
+  top: 15%;
+  right: -27px;
+}
+
+.intro--title-opacity {
+  font-size: 72px;
+  line-height: 90%;
+  width: 305px;
+  height: 130px;
+}
+
+.intro--socials {
+  position: absolute;
+  bottom: 143px;
+  right: 24px;
+}
+
+.intro--video {
+  bottom: -160px;
+  right: 74px;
+}
+
+.video--item {
+  min-width: 295px;
+  height: 187px;
+}
+
+/* top-excursion */
+
+.suptitle-ancor {
+    display: none;
+}
+
+
+
+
+
+
+/* FOOTER */
+
+.footer-wrap {
+    display: flex;
+    margin: 47px 0 51px 0;
+    flex-direction: column;
+}
+
+.footer-logo {
+    width: 80px;
+    height: 114px;
+}
+
+
+.link-footer {
+    margin: 0;
+}
+
+.nav-footer li{
+    margin-bottom: 5px;
+    font-size: 12px;
+    line-height: 15px;
+}
+
+.numbers-item {
+    width: 100px;
+    height: 15px;
+    font-weight: 500;
+    font-size: 12px;
+
+}
+
+.socials-mail {
+    display: none;
+}
+
+
+
+
+@media only screen and (min-width: 428px) and (max-width: 768px){
+  .container-width {
+  margin: 0px 79px 0 79px;
+}
+
+.container-width-left {
+  margin: 0px 0px 0 79px;
+}
+
+.container-width-right {
+  margin: 0px 79px 0px 0px;
+}
+
+.container {
+    width: 100%;
+}
+
+.footer {
+  flex: 0 0 auto;
+}
+
+.nav--menu li {
+    display: none;
+}
+}
+}

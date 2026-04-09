@@ -1,0 +1,181 @@
+/* Общие стили */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Минимальная высота страницы равна высоте видимой области */
+  background: #1a1a1a; /* Темный фон */
+  color: #fff;
+}
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.header--inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 0 0 0;
+}
+
+
+.header--icon img {
+    width: 150px;
+    height: 108px;
+}
+
+/* nav */
+
+.nav--menu li {
+    display: inline-block;
+}
+
+.nav--link {
+    color: #fff;
+    transition: color .2s linear;
+    display: grid;
+    grid-auto-flow: column; 
+    gap: 100px; 
+    vertical-align: top;
+    margin: 0 10px;
+}
+
+.nav--link:hover {
+    color: #ff0000;
+}
+
+/* Основной контейнер */
+.main-container {
+  flex: 2; /* Растягиваем основной контейнер на всё доступное пространство */
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Контейнер для ссылок */
+.links-container {
+  flex: 1;
+  display: flex;
+  justify-content: top left;
+  align-items: top;
+  background: rgba(0, 0, 0, 0.7); /* Темный полупрозрачный фон */
+  backdrop-filter: blur(10px); /* Размытие фона */
+  padding: 30px;
+  max-width: 40%; /* Контейнер занимает 60% страницы */
+  z-index: 2; /* Чтобы контейнер был поверх фотографии */
+}
+
+/* Список ссылок */
+.links-list {
+  list-style: none;
+  padding: 35px;
+  margin: 20px;
+}
+
+.links-list li {
+  margin-bottom: 20px;
+}
+
+.links-list a {
+  text-decoration: none;
+  color: #4b4b4b;
+  font-size: 40px;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.3s ease;
+  display: block;
+}
+
+.links-list a:hover {
+  color: #ffffff; /* Цвет при наведении */
+  transform: translateX(10px); /* Сдвиг вправо при наведении */
+}
+
+/* Фотография справа */
+.photo {
+  position: absolute;
+  top: 50%;
+  right: 10%; /* Отступ от правого края */
+  transform: translateY(-50%); /* Центрирование по вертикали */
+  width: 60%; /* Ширина фотографии */
+  max-width: 680px; /* Максимальная ширина */
+  z-index: 1; /* Чтобы фотография была под контейнером */
+  border-radius: 15px; /* Закругленные углы */
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Тень */
+}
+
+.photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Подвал */
+.footer {
+  background: rgba(0, 0, 0, 0.8); /* Темный полупрозрачный фон */
+  padding: 20px;
+  text-align: center;
+  z-index: 3; /* Чтобы подвал был поверх других элементов */
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Логотип */
+.logo img {
+  height: 50px; /* Высота логотипа */
+  width: auto;
+}
+
+/* Иконки социальных сетей */
+.social-icons {
+  display: flex;
+  gap: 15px; /* Расстояние между иконками */
+}
+
+.social-icons a {
+  color: #4b4b4b;
+  font-size: 1.5em;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #ffffff; /* Цвет при наведении */
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .links-container {
+      max-width: 100%; /* Контейнер занимает всю ширину */
+      backdrop-filter: none; /* Убрать размытие на мобильных */
+  }
+
+  .photo {
+      display: none; /* Скрыть фотографию на мобильных */
+  }
+
+  .footer-content {
+      flex-direction: column;
+      gap: 10px;
+  }
+
+  .logo img {
+      height: 40px; /* Уменьшить логотип на мобильных */
+  }
+
+  .social-icons {
+      gap: 10px;
+  }
+}

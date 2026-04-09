@@ -1,0 +1,362 @@
+/* style.css */
+
+/* Основные переменные цветов */
+:root {
+    --main-bg-color: #121212;
+    --secondary-bg-color: #1E1E1E;
+    --accent-color: #ffffff;
+    --text-color: #E0E0E0;
+    --text-secondary: #AAAAAA;
+}
+
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--main-bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Шапка сайта */
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.header--inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 0 0 0;
+}
+
+
+.header--icon img {
+    width: 150px;
+    height: 108px;
+}
+
+/* nav */
+
+.nav--menu li {
+    display: inline-block;
+}
+
+.nav--link {
+    color: #fff;
+    transition: color .2s linear;
+    display: grid;
+    grid-auto-flow: column; 
+    gap: 100px; 
+    vertical-align: top;
+    margin: 0 10px;
+}
+
+.nav--link:hover {
+    color: #616161;
+}
+
+
+/* Герой-секция */
+.hero {
+    padding: 150px 0 80px;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../img/mainImg.jpg') no-repeat center/cover;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: var(--accent-color);
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--text-secondary);
+}
+
+/* Секция мастеров */
+.masters-section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+    font-size: 36px;
+    position: relative;
+}
+
+.section-title:after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: var(--accent-color);
+    margin: 15px auto 0;
+}
+
+.masters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 40px;
+}
+
+.master-card {
+    background-color: var(--secondary-bg-color);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s;
+}
+
+.master-card:hover {
+    transform: translateY(-10px);
+}
+
+.master-image {
+    height: 400px;
+    overflow: hidden;
+}
+
+.master-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.master-card:hover .master-image img {
+    transform: scale(1.05);
+}
+
+.master-info {
+    padding: 25px;
+}
+
+.master-name {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: var(--accent-color);
+}
+
+.master-specialty {
+    font-size: 16px;
+    color: var(--text-secondary);
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.master-experience {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.master-experience svg {
+    margin-right: 8px;
+    fill: var(--accent-color);
+}
+
+.master-description {
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.master-styles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.style-tag {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: var(--accent-color);
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+/* Обновленный CSS для корректного отображения 8 карточек */
+.masters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    justify-items: center;
+}
+
+.master-card {
+    width: 100%;
+    max-width: 380px;
+    background-color: var(--secondary-bg-color);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin-bottom: 20px;
+}
+
+.master-image {
+    height: 380px;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Медиазапросы для адаптации */
+@media (max-width: 1200px) {
+    .masters-grid {
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .masters-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+    }
+    .master-image {
+        height: 340px;
+    }
+}
+
+@media (max-width: 680px) {
+    .masters-grid {
+        grid-template-columns: 1fr;
+    }
+    .master-card {
+        max-width: 100%;
+    }
+}
+
+/* Убираем параллакс-эффект, если он вызывает проблемы */
+.master-card {
+    transform-style: flat;
+}
+
+/* Кнопки */
+.btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: #000000;
+    padding: 12px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #414141;
+}
+
+.footer {
+  background: rgba(0, 0, 0, 0.8); /* Темный полупрозрачный фон */
+  padding: 20px;
+  text-align: center;
+  z-index: 3; /* Чтобы подвал был поверх других элементов */
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Логотип */
+.logo img {
+  height: 50px; /* Высота логотипа */
+  width: auto;
+}
+
+/* Иконки социальных сетей */
+.social-icons {
+  display: flex;
+  gap: 15px; /* Расстояние между иконками */
+}
+
+.social-icons a {
+  color: #4b4b4b;
+  font-size: 1.5em;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #ffffff; /* Цвет при наведении */
+}
+
+
+/* Медиа-запросы для адаптивности */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+    }
+
+    nav ul {
+        margin-top: 20px;
+    }
+
+    nav ul li {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    .hero {
+        padding: 120px 0 60px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .masters-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .master-image {
+        height: 350px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 28px;
+        margin-bottom: 40px;
+    }
+
+    .master-name {
+        font-size: 20px;
+    }
+}
